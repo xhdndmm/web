@@ -1,8 +1,6 @@
 //[https://github.com/xhdndmm/web]
 //[https://xhdndmm.net/]
 
-document.getElementById('year').textContent = new Date().getFullYear();
-
 const links = [...document.querySelectorAll('.nav-links a')];
 const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
 
