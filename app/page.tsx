@@ -102,7 +102,7 @@ export default function HomePage() {
               </h1>
               <p className="hero-quote">世界破破烂烂，小猫缝缝补补</p>
               <div className="hero-actions">
-                <a className="btn btn-primary" href="#projects">
+                <a className="btn btn-primary" href="https://github.com/xhdndmm?tab=repositories">
                   查看项目
                 </a>
                 <a className="btn btn-ghost" href="#contact">
